@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>辺境村の復興記</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>辺境村の復興記</h1>
+    </header>
+
+    <section id="status" aria-label="ステータス">
+      <div class="row">
+        <span id="date"></span>
+        <span>場所: <b id="place"></b></span>
+        <span>所持金: <b id="money"></b></span>
+      </div>
+      <div class="row">
+        <span class="gauge">体力 <span class="bar"><span id="stamina-bar" class="fill stamina"></span></span> <span id="stamina-text"></span></span>
+        <span class="gauge">満腹 <span class="bar"><span id="satiety-bar" class="fill satiety"></span></span> <span id="satiety-text"></span></span>
+      </div>
+    </section>
+
+    <section id="log" aria-live="polite" aria-label="できごと"></section>
+
+    <section id="menu" aria-label="メニュー">
+      <h2 id="menu-title"></h2>
+      <div id="menu-lines"></div>
+      <div id="menu-options"></div>
+      <p class="help">数字キーで選択 / 0・Esc で戻る</p>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script>V.startUI();</script>
+</body>
+</html>

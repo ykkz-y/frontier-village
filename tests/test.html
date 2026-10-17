@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>tests</title>
+</head>
+<body>
+  <pre id="out">running...</pre>
+
+  <!-- 画面テスト用に本物と同じ部品を置く -->
+  <div hidden>
+    <span id="date"></span><b id="place"></b><b id="money"></b>
+    <span id="stamina-bar"></span><span id="stamina-text"></span>
+    <span id="satiety-bar"></span><span id="satiety-text"></span>
+    <section id="log"></section>
+    <h2 id="menu-title"></h2><div id="menu-lines"></div><div id="menu-options"></div>
+  </div>
+
+  <script>window.V = { SAVE_KEY: 'village-test' };</script>
+  <script src="../js/data.js"></script>
+  <script src="../js/game.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="bot.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>
