@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>荒地の生業</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>荒地の生業</h1>
+    <span class="cell"><b id="date"></b> <span id="clock"></span></span>
+    <span class="cell daylight" title="日没までの残り時間"><span id="daylight"></span></span>
+    <span class="cell">銭 <b id="money"></b></span>
+    <span class="cell">信用 <b id="credit"></b></span>
+  </header>
+  <nav id="tabs" aria-label="タブ"></nav>
+  <div class="layout">
+    <main id="view"></main>
+    <aside id="log" aria-live="polite" aria-label="帳面"></aside>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script>N.startUI();</script>
+</body>
+</html>

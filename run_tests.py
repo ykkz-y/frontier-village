@@ -1,6 +1,7 @@
 """ヘッドレスの Edge / Chrome で tests/test.html を開き、結果を表示する。
 
-python run_tests.py
+python run_tests.py          # 辺境村の復興記
+python run_tests.py nariwai  # 荒地の生業
 """
 from __future__ import annotations
 
@@ -31,7 +32,8 @@ def find_browser() -> str:
 
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
-    page = (Path(__file__).parent / "tests" / "test.html").resolve().as_uri()
+    game_dir = Path(__file__).parent / (sys.argv[1] if len(sys.argv) > 1 else ".")
+    page = (game_dir / "tests" / "test.html").resolve().as_uri()
     with tempfile.TemporaryDirectory() as profile:
         dom = subprocess.run(
             [find_browser(), "--headless", "--disable-gpu", f"--user-data-dir={profile}", "--dump-dom", page],

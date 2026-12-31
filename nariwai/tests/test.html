@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>tests</title>
+</head>
+<body>
+  <pre id="out">running...</pre>
+
+  <!-- 画面テスト用に本物と同じ部品を置く -->
+  <div hidden>
+    <b id="date"></b><span id="clock"></span><span id="daylight"></span><b id="money"></b><b id="credit"></b>
+    <nav id="tabs"></nav>
+    <main id="view"></main>
+    <aside id="log"></aside>
+  </div>
+
+  <script>window.N = { SAVE_KEY: 'nariwai-test' };</script>
+  <script src="../js/data.js"></script>
+  <script src="../js/game.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="bot.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>
