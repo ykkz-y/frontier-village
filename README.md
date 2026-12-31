@@ -2,6 +2,8 @@
 
 採集・狩猟・採掘で素材を集め、加工して NPC と交易し、寂れた村を復興させるテキストゲーム。
 
+**[ブラウザで遊ぶ](https://ykkz-y.github.io/frontier-village/)** ／ 姉妹作 [荒地の生業を遊ぶ](https://ykkz-y.github.io/frontier-village/nariwai/)
+
 > 別テイストの姉妹作 [荒地の生業](nariwai/)（ストーリー・体力なし、加工と掲示板交易だけ）も同じリポジトリにある。
 
 - `index.html` をブラウザで開くだけで遊べる（サーバー不要・外部ライブラリなし）
@@ -15,7 +17,7 @@
 
 ## 動かし方
 
-リポジトリをクローンするか、GitHub の「Code」→「Download ZIP」で取得して展開し、`index.html` をブラウザで開く。姉妹作は `nariwai/index.html` を開く。
+上のリンクを開けばそのまま遊べる。手元で動かすときは、リポジトリをクローンするか、GitHub の「Code」→「Download ZIP」で取得して展開し、`index.html` をブラウザで開く。姉妹作は `nariwai/index.html` を開く。
 
 ## 遊び方
 
