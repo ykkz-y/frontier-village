@@ -54,6 +54,8 @@
 
 ## テスト
 
+`python tools/check.py` で、JavaScript の構文と2作のテストをまとめて確かめる(Node.js も必要)。テストだけを動かすときは次のとおり。
+
 ```
 python run_tests.py          # このゲーム
 python run_tests.py nariwai  # 荒地の生業
